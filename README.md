@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Precious 👋
 
-<!--
-**TachiPrecious/TachiPrecious** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | React | JavaScript | Tailwind CSS
 
-Here are some ideas to get you started:
+I'm a frontend developer passionate about building responsive, interactive, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems, and turning ideas into functional web experiences.
+
+### 🛠️ Technologies & Tools
+
+- **Frontend:** HTML5, CSS3, JavaScript, React.js
+- **Styling:** Tailwind CSS
+- **Tools:** Git, GitHub, Vite, VS Code
+
+### 🚀 Featured Projects
+
+**SkyCast – Weather Dashboard**
+
+A responsive weather application featuring city search, geolocation, weather forecasts, and favourite cities.
+
+**AgroMate – Agricultural Website**
+
+An agricultural website built with React and Tailwind CSS.
+
+**React Calculator**
+
+An interactive calculator built with React.
+
+### 🌱 Currently Learning
+
+- Improving my React development skills.
+- Building more advanced frontend projects.
+- Strengthening my JavaScript knowledge.
+
+### 🤝 Let's Connect
+
+I'm interested in learning, collaborating, and growing as a frontend developer.
+
